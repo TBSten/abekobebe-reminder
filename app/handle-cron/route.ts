@@ -6,7 +6,6 @@ const TEAM_F_ROLE_ID = process.env.TEAM_F_ROLE_ID as string
 
 const message = ()=> `
 <@&${TEAM_F_ROLE_ID}>
-
 # 🧪 今週のテスト進捗
 
 - タスク一覧 : https://github.com/orgs/NID-kt/projects/7/views/2
