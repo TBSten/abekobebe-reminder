@@ -6,7 +6,17 @@ const TEAM_F_ROLE_ID = process.env.TEAM_F_ROLE_ID as string
 
 const message = ()=> `
 <@&${TEAM_F_ROLE_ID}>
-↓↓ 今週のペアプロ/レビュー会 ↓↓
+
+# 🧪 今週のテスト進捗
+
+- タスク一覧 : https://github.com/orgs/NID-kt/projects/7/views/2
+- テンプレに従って 今週の自分の今週の持ちタスク と 進捗を書いてください
+\`\`\`
+@{自分のメンション}
+- {タスク}
+  - 進捗: 
+  - 見込み: 
+\`\`\`
 `.trim()
 
 export const GET = async (request: NextRequest) => {
